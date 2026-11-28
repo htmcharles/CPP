@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./Tests(cat and exam)/Practical/Y2D/rudaseswa_thierry_D (2)/rudaseswa_thierry_D/public/fonts/fa-solid-600.ttf"],
+      "args": ["./Tests(cat and exam)/Practical/Y2D/rudaseswa_thierry_D (2)/rudaseswa_thierry_D/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
